@@ -70,6 +70,9 @@ class ShuttleTile private(
   val masterNode = visibilityNode
   val slaveNode = TLIdentityNode()
 
+  override val bwRegNode = None
+  override val accessNode = None
+
   tlOtherMastersNode := TLBuffer() := tlMasterXbar.node
   masterNode :=* tlOtherMastersNode
 
